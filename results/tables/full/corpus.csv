@@ -1,0 +1,13 @@
+id,lang,split,title,code_points,bytes,bytes_per_cp,alphabet,diacritics
+ar_darimi,ar,train,"al-Darimi, Sunan",867894,1524943,1.757,54,0
+ar_bayan,ar,train,"al-Jahiz, al-Bayan wa-l-Tabyin",826604,1478014,1.788,45,0
+ar_bukhari,ar,test,"al-Bukhari, Sahih",3048625,5357690,1.757,58,0
+ar_hayawan,ar,test,"al-Jahiz, al-Hayawan",1715826,3075596,1.792,47,0
+ar_rawd,ar,test,"al-Suhayli, al-Rawd al-Unuf",1185918,2123416,1.791,65,0
+ar_ahkam,ar,test,"Ibn al-Kharrat, al-Ahkam al-Shar'iyya",2597657,4563510,1.757,72,0
+en_pride,en,train,"Austen, Pride and Prejudice",682335,689397,1.01,75,0
+en_jane,en,train,"Bronte, Jane Eyre",1020291,1020291,1,80,0
+en_moby,en,test,"Melville, Moby-Dick",1214981,1230543,1.013,97,0
+en_war,en,test,"Tolstoy, War and Peace",3191736,3257589,1.021,103,0
+en_expect,en,test,"Dickens, Great Expectations",989904,1005610,1.016,80,0
+en_copper,en,test,"Dickens, David Copperfield",1925608,1966106,1.021,79,0

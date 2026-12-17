@@ -1,0 +1,31 @@
+{
+ "mode": "full",
+ "environment": {
+  "mode": "full",
+  "os": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+  "logical_cpus": 8,
+  "python": "3.11.8",
+  "implementation": "CPython",
+  "date": "2026-12-17",
+  "seed": 2026,
+  "repetitions": 11
+ },
+ "instances": 142,
+ "measurements": 1714,
+ "median_relative_iqr": 0.48993344265429123,
+ "scaling_slopes_k1": {
+  "ac/ar": 1.045879881423513,
+  "ac/en": 0.8821140682212123,
+  "bmh/ar": 1.0593905272103743,
+  "bmh/en": 0.8242109610046398,
+  "builtin/ar": 1.0291258011100872,
+  "builtin/en": 0.9757946146799725,
+  "kmp/ar": 1.0513271940709468,
+  "kmp/en": 0.817883401686366,
+  "naive/ar": 1.001151786822458,
+  "naive/en": 0.8273554578131858,
+  "pyac/ar": 1.0515831590608957,
+  "pyac/en": 0.8418381276879877
+ }
+}

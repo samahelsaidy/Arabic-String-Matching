@@ -1,0 +1,11 @@
+{
+ "mode": "full",
+ "os": "Windows-10-10.0.19045-SP0",
+ "cpu": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+ "logical_cpus": 8,
+ "python": "3.11.8",
+ "implementation": "CPython",
+ "date": "2026-12-17",
+ "seed": 2026,
+ "repetitions": 11
+}

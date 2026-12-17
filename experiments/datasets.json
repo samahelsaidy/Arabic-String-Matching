@@ -1,0 +1,110 @@
+[
+ {
+  "id": "ar_darimi",
+  "lang": "ar",
+  "split": "train",
+  "title": "al-Darimi, Sunan",
+  "url": "https://raw.githubusercontent.com/OpenITI/0275AH/bcd338b0a4d98cfda90ff189320ddc4142e0f992/data/0255CabdAllahDarimi/0255CabdAllahDarimi.Sunan/0255CabdAllahDarimi.Sunan.JK000842-ara1",
+  "sha256": "9018a1a6cb4301d4e085c0f35a248cc0e0b4d88b4deed8ab2ee92995a5c8b248",
+  "bytes": 1574728
+ },
+ {
+  "id": "ar_bayan",
+  "lang": "ar",
+  "split": "train",
+  "title": "al-Jahiz, al-Bayan wa-l-Tabyin",
+  "url": "https://raw.githubusercontent.com/OpenITI/0275AH/bcd338b0a4d98cfda90ff189320ddc4142e0f992/data/0255Jahiz/0255Jahiz.BayanWaTabyin/0255Jahiz.BayanWaTabyin.JK001009-ara1",
+  "sha256": "5d02338b8170fc9f7a5ac33c0b045e65f824e82dfa739de45fa85d8843fb7606",
+  "bytes": 1527598
+ },
+ {
+  "id": "ar_bukhari",
+  "lang": "ar",
+  "split": "test",
+  "title": "al-Bukhari, Sahih",
+  "url": "https://raw.githubusercontent.com/OpenITI/0275AH/bcd338b0a4d98cfda90ff189320ddc4142e0f992/data/0256Bukhari/0256Bukhari.Sahih/0256Bukhari.Sahih.JK000110-ara1.completed",
+  "sha256": "69e95684acfde24171d29dd7ba43ff2c8f9b54ade5e3ab0a73899c06671082b7",
+  "bytes": 5524762
+ },
+ {
+  "id": "ar_hayawan",
+  "lang": "ar",
+  "split": "test",
+  "title": "al-Jahiz, al-Hayawan",
+  "url": "https://raw.githubusercontent.com/OpenITI/0275AH/bcd338b0a4d98cfda90ff189320ddc4142e0f992/data/0255Jahiz/0255Jahiz.Hayawan/0255Jahiz.Hayawan.JK007068-ara1",
+  "sha256": "dfd667502799f739a987554e4e15893e39929d555df81efbdca83acc3c268aaa",
+  "bytes": 3240488
+ },
+ {
+  "id": "ar_rawd",
+  "lang": "ar",
+  "split": "test",
+  "title": "al-Suhayli, al-Rawd al-Unuf",
+  "url": "https://raw.githubusercontent.com/OpenITI/0600AH/b9d1ba7f5ebe8250b4a3df6f4e54d51eb2806b1f/data/0581AbuQasimSuhayli/0581AbuQasimSuhayli.RawdUnuf/0581AbuQasimSuhayli.RawdUnuf.JK001463-ara1",
+  "sha256": "e80be5da1786c889a0eda0f1c8d223e4c58b5f9f4c7a12075b2e488bda9ec89a",
+  "bytes": 2199935
+ },
+ {
+  "id": "ar_ahkam",
+  "lang": "ar",
+  "split": "test",
+  "title": "Ibn al-Kharrat, al-Ahkam al-Shar'iyya",
+  "url": "https://raw.githubusercontent.com/OpenITI/0600AH/b9d1ba7f5ebe8250b4a3df6f4e54d51eb2806b1f/data/0581IbnKharratIshbili/0581IbnKharratIshbili.AhkamSharciyya/0581IbnKharratIshbili.AhkamSharciyya.Shamela0004289-ara1",
+  "sha256": "c7c3c1ad548073dd15f866bce098d2a33772185c93c9409f4cc2b03943520ded",
+  "bytes": 4701130
+ },
+ {
+  "id": "en_pride",
+  "lang": "en",
+  "split": "train",
+  "title": "Austen, Pride and Prejudice",
+  "url": "https://raw.githubusercontent.com/GITenberg/Pride-and-Prejudice_1342/81db45c9c48c592f0b77f01fc59e677ad0a5634e/1342-0.txt",
+  "sha256": "48e0522844402a86a3ea98f0947ba85ea54838db3c59022299298ed968a5a163",
+  "bytes": 724725
+ },
+ {
+  "id": "en_jane",
+  "lang": "en",
+  "split": "train",
+  "title": "Bronte, Jane Eyre",
+  "url": "https://raw.githubusercontent.com/GITenberg/Jane-Eyre_1260/d8976a3c05269fb2ecb83d4575d82c6c2abe0012/1260.txt",
+  "sha256": "bc74b04ec70c9283323f5043f3305c4b08e70650a96ca5a9e1c5e5c5b4c0aa9a",
+  "bytes": 1070330
+ },
+ {
+  "id": "en_moby",
+  "lang": "en",
+  "split": "test",
+  "title": "Melville, Moby-Dick",
+  "url": "https://raw.githubusercontent.com/GITenberg/Moby-Dick--Or-The-Whale_2701/bdf1948e6cd00963730971e5624e764a35f238c3/2701-0.txt",
+  "sha256": "baf9b04fcf6e0008f30eaaa6697277751448c1070b20175e0082f28cbb161fd3",
+  "bytes": 1276201
+ },
+ {
+  "id": "en_war",
+  "lang": "en",
+  "split": "test",
+  "title": "Tolstoy, War and Peace",
+  "url": "https://raw.githubusercontent.com/GITenberg/War-and-Peace_2600/fa22ab90f00f627e83d14acabe32d91602d2365d/2600-0.txt",
+  "sha256": "6cbcc5ca5e590fb9ace161a5b93e4ecf280d7118104be0d63b686c004cfa70ae",
+  "bytes": 3359542
+ },
+ {
+  "id": "en_expect",
+  "lang": "en",
+  "split": "test",
+  "title": "Dickens, Great Expectations",
+  "url": "https://raw.githubusercontent.com/GITenberg/Great-Expectations_1400/889db0e100928a957f469bf834c564d04065c8e6/1400-0.txt",
+  "sha256": "b58ce42c630e06314f2442d5937fa8a8556b6e3c5c16f4713c7332a4bb50b420",
+  "bytes": 1049619
+ },
+ {
+  "id": "en_copper",
+  "lang": "en",
+  "split": "test",
+  "title": "Dickens, David Copperfield",
+  "url": "https://raw.githubusercontent.com/GITenberg/David-Copperfield_766/1cfa9f937da3d37507885e00150ece32fb475da9/766-0.txt",
+  "sha256": "405d8997c6c5047c6b3ceb5ad1388bd2d30aa78598952744e23a23cea7100e6b",
+  "bytes": 2033142
+ }
+]

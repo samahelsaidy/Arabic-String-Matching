@@ -1,0 +1,16 @@
+algo,repr,ratio,p,p_holm
+ac,bytes,0.50304,0.028571,0.42857
+ac,codepoints,0.74534,0.028571,0.42857
+ac,int_codepoints,0.95124,0.57143,1
+bmh,bytes,0.77162,0.11429,0.68571
+bmh,codepoints,0.73176,0.057143,0.45714
+bmh,int_codepoints,0.84042,0.17143,0.85714
+builtin,bytes,0.68166,0.057143,0.45714
+builtin,codepoints,0.91052,0.71429,1
+kmp,bytes,0.51118,0.028571,0.42857
+kmp,codepoints,0.65896,0.028571,0.42857
+kmp,int_codepoints,1.0125,0.91429,1
+naive,bytes,0.49947,0.028571,0.42857
+naive,codepoints,0.7024,0.028571,0.42857
+pyac,bytes,0.38614,0.028571,0.42857
+pyac,codepoints,1.1087,0.2,0.85714

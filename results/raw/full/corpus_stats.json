@@ -1,0 +1,134 @@
+[
+ {
+  "id": "ar_darimi",
+  "lang": "ar",
+  "split": "train",
+  "title": "al-Darimi, Sunan",
+  "code_points": 867894,
+  "bytes": 1524943,
+  "bytes_per_cp": 1.757,
+  "alphabet": 54,
+  "diacritics": 0
+ },
+ {
+  "id": "ar_bayan",
+  "lang": "ar",
+  "split": "train",
+  "title": "al-Jahiz, al-Bayan wa-l-Tabyin",
+  "code_points": 826604,
+  "bytes": 1478014,
+  "bytes_per_cp": 1.788,
+  "alphabet": 45,
+  "diacritics": 0
+ },
+ {
+  "id": "ar_bukhari",
+  "lang": "ar",
+  "split": "test",
+  "title": "al-Bukhari, Sahih",
+  "code_points": 3048625,
+  "bytes": 5357690,
+  "bytes_per_cp": 1.757,
+  "alphabet": 58,
+  "diacritics": 0
+ },
+ {
+  "id": "ar_hayawan",
+  "lang": "ar",
+  "split": "test",
+  "title": "al-Jahiz, al-Hayawan",
+  "code_points": 1715826,
+  "bytes": 3075596,
+  "bytes_per_cp": 1.792,
+  "alphabet": 47,
+  "diacritics": 0
+ },
+ {
+  "id": "ar_rawd",
+  "lang": "ar",
+  "split": "test",
+  "title": "al-Suhayli, al-Rawd al-Unuf",
+  "code_points": 1185918,
+  "bytes": 2123416,
+  "bytes_per_cp": 1.791,
+  "alphabet": 65,
+  "diacritics": 0
+ },
+ {
+  "id": "ar_ahkam",
+  "lang": "ar",
+  "split": "test",
+  "title": "Ibn al-Kharrat, al-Ahkam al-Shar'iyya",
+  "code_points": 2597657,
+  "bytes": 4563510,
+  "bytes_per_cp": 1.757,
+  "alphabet": 72,
+  "diacritics": 0
+ },
+ {
+  "id": "en_pride",
+  "lang": "en",
+  "split": "train",
+  "title": "Austen, Pride and Prejudice",
+  "code_points": 682335,
+  "bytes": 689397,
+  "bytes_per_cp": 1.01,
+  "alphabet": 75,
+  "diacritics": 0
+ },
+ {
+  "id": "en_jane",
+  "lang": "en",
+  "split": "train",
+  "title": "Bronte, Jane Eyre",
+  "code_points": 1020291,
+  "bytes": 1020291,
+  "bytes_per_cp": 1.0,
+  "alphabet": 80,
+  "diacritics": 0
+ },
+ {
+  "id": "en_moby",
+  "lang": "en",
+  "split": "test",
+  "title": "Melville, Moby-Dick",
+  "code_points": 1214981,
+  "bytes": 1230543,
+  "bytes_per_cp": 1.013,
+  "alphabet": 97,
+  "diacritics": 0
+ },
+ {
+  "id": "en_war",
+  "lang": "en",
+  "split": "test",
+  "title": "Tolstoy, War and Peace",
+  "code_points": 3191736,
+  "bytes": 3257589,
+  "bytes_per_cp": 1.021,
+  "alphabet": 103,
+  "diacritics": 0
+ },
+ {
+  "id": "en_expect",
+  "lang": "en",
+  "split": "test",
+  "title": "Dickens, Great Expectations",
+  "code_points": 989904,
+  "bytes": 1005610,
+  "bytes_per_cp": 1.016,
+  "alphabet": 80,
+  "diacritics": 0
+ },
+ {
+  "id": "en_copper",
+  "lang": "en",
+  "split": "test",
+  "title": "Dickens, David Copperfield",
+  "code_points": 1925608,
+  "bytes": 1966106,
+  "bytes_per_cp": 1.021,
+  "alphabet": 79,
+  "diacritics": 0
+ }
+]

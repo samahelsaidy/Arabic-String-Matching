@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+.vs/
+results/*/demo/
+results/*/quick/
